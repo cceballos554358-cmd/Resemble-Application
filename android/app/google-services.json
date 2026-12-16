@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1039630378312",
+    "project_id": "resemble-a72bc",
+    "storage_bucket": "resemble-a72bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039630378312:android:f2fee5f2c7949fe66abf7d",
+        "android_client_info": {
+          "package_name": "com.example.resemble"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1039630378312-0hp0q639jjv3e0boe2qg0ej6spt87ho1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.resemble",
+            "certificate_hash": "6f60868cc92da1f5ec0dfe241d37383428e5d91c"
+          }
+        },
+        {
+          "client_id": "1039630378312-frjstp6kc6640qdkl14obmsmkd42fene.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOAqFkZW2D1MiMR-go36ot0tXMcmHlv8o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1039630378312-frjstp6kc6640qdkl14obmsmkd42fene.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1039630378312-akrfqqqhfgnpdpesnnu8qdm1lgnnn1mn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.resemble"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

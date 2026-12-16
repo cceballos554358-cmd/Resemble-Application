@@ -1,0 +1,62 @@
+name: resemble
+
+description: A new Flutter project.
+publish_to: 'none' # private
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_analytics: ^10.9.0
+  firebase_crashlytics: ^3.4.0
+  cloudinary_sdk: 5.0.1
+  flutter_riverpod: ^2.4.9
+  provider: ^6.0.5
+  firebase_auth: ^4.7.2
+  google_sign_in: ^6.2.1
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.0
+  firebase_core: ^2.32.0
+  cloud_firestore: ^4.16.0
+  http: ^1.2.1
+  intl: ^0.19.0
+  flutter_svg: ^2.0.10
+  image_picker: ^1.1.1
+  uuid: ^4.5.1
+  fl_chart: ^0.63.0
+  image: 4.13.1
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  flutter_secure_storage: ^11.2.0
+  geolocator: ^14.2.0
+  permission_handler: ^12.0.1
+  url_launcher: ^6.3.1
+  flutter_local_notifications: ^22.0.0
+  timezone: ^0.11.2
+
+dev_dependencies:
+  flutter_lints: ^2.0.0
+  flutter_test:
+    sdk: flutter
+
+dependency_overrides:
+  # Match the generated Pigeon protocol in firebase_auth 4.16.0's Android plugin.
+  firebase_auth_platform_interface: 7.0.9
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/resemble_r_gradient.svg
+    - assets/images/resemble_r_white.svg
+    - assets/images/resemble_r_purple.png
+    - assets/images/resemble_app_icon.png
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/resemble_r_purple.png
+  android: true
+  ios: true
+  web: false
+  fullscreen: true

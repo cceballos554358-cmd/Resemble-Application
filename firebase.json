@@ -1,0 +1,25 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "resemble-a72bc",
+          "appId": "1:1039630378312:android:f2fee5f2c7949fe66abf7d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "resemble-a72bc",
+          "configurations": {
+            "android": "1:1039630378312:android:f2fee5f2c7949fe66abf7d",
+            "ios": "1:1039630378312:ios:19e22e14886f5b0c6abf7d"
+          }
+        }
+      }
+    }
+  }
+}
